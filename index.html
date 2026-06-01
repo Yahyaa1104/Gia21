@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Untuk Kamu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700&family=Sacramento&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="intro-active">
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="hearts" aria-hidden="true"></div>
+
+  <section class="opening" id="opening" aria-label="Pembukaan surprise">
+    <div class="opening-glow" aria-hidden="true"></div>
+    <div class="opening-copy">
+      <p class="eyebrow">Sebelum mulai</p>
+      <h1>Ada halaman kecil yang dibuat cuma untuk kamu.</h1>
+      <p>
+        Tarik napas sebentar. Hari ini aku ingin kamu tahu satu hal sederhana:
+        kamu adalah bagian paling manis dari cerita yang ingin aku jaga.
+      </p>
+      <button class="primary-btn open-story" id="openStoryBtn" type="button">
+        <span aria-hidden="true">&#10084;</span>
+        Buka ceritanya
+      </button>
+    </div>
+
+    <div class="opening-photos" aria-hidden="true">
+      <div class="opening-photo opening-photo-main">
+        <img src="WhatsApp Image 2026-06-01 at 21.41.39.jpeg" alt="">
+      </div>
+      <div class="opening-photo opening-photo-small first">
+        <img src="WhatsApp Image 2026-06-01 at 21.39.10.jpeg" alt="">
+      </div>
+      <div class="opening-photo opening-photo-small second">
+        <img src="WhatsApp Image 2026-06-01 at 21.40.17.jpeg" alt="">
+      </div>
+      <p class="opening-script">for the one I love</p>
+    </div>
+  </section>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow">Cerita kita</p>
+        <h1>Untuk kamu, tempat paling indah untuk pulang.</h1>
+        <p class="lead" id="typedLine">
+          Aku tidak butuh dunia yang sempurna, selama di dalamnya masih ada kamu.
+        </p>
+
+        <div class="hero-actions">
+          <button class="primary-btn" id="surpriseBtn" type="button">
+            <span aria-hidden="true">&#10084;</span>
+            Buka surat cinta
+          </button>
+          <button class="glass-btn" id="nextBtn" type="button">
+            <span aria-hidden="true">&#10022;</span>
+            Ganti kenangan
+          </button>
+        </div>
+
+        <div class="love-stats" aria-label="Ringkasan cinta">
+          <div>
+            <strong>12</strong>
+            <span>foto kenangan</span>
+          </div>
+          <div>
+            <strong>1</strong>
+            <span>hati yang memilih</span>
+          </div>
+          <div>
+            <strong>&#8734;</strong>
+            <span>alasan sayang</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-stage" aria-label="Foto utama">
+        <div class="photo-frame main-frame">
+          <img id="mainPhoto" src="WhatsApp Image 2026-06-01 at 21.39.09.jpeg" alt="Kenangan romantis">
+        </div>
+        <div class="mini-frame mini-one">
+          <img src="WhatsApp Image 2026-06-01 at 21.39.57.jpeg" alt="Momen romantis">
+        </div>
+        <div class="mini-frame mini-two">
+          <img src="WhatsApp Image 2026-06-01 at 21.40.20.jpeg" alt="Kenangan berdua">
+        </div>
+        <div class="mini-frame mini-three">
+          <img src="WhatsApp Image 2026-06-01 at 21.41.33.jpeg" alt="Foto penuh rasa">
+        </div>
+        <p class="signature">always, you</p>
+      </div>
+    </section>
+
+    <section class="letter" id="loveNote" aria-live="polite">
+      <div>
+        <p class="script-title">Surat kecil</p>
+        <h2>Ada rasa yang tidak pernah habis.</h2>
+      </div>
+      <p id="letterText">
+        Terima kasih sudah hadir dengan cara yang paling manis. Kamu membuat hari biasa terasa punya cahaya, membuat lelah terasa lebih ringan, dan membuat aku percaya bahwa dicintai dengan tulus itu nyata.
+      </p>
+    </section>
+
+    <section class="film-strip" aria-label="Pilihan foto">
+      <div class="section-heading">
+        <p class="eyebrow">Pilih kenangan</p>
+        <h2>Setiap foto punya rasa yang ingin tinggal lebih lama.</h2>
+      </div>
+      <div class="strip" id="strip"></div>
+    </section>
+
+    <section class="reasons">
+      <div class="reason-card">
+        <span>01</span>
+        <h3>Karena kamu hangat.</h3>
+        <p>Cara kamu hadir membuat dunia terasa tidak terlalu ramai dan tidak terlalu berat.</p>
+      </div>
+      <div class="reason-card">
+        <span>02</span>
+        <h3>Karena kamu rumah.</h3>
+        <p>Di dekatmu, hal kecil pun terasa cukup untuk membuat hati tenang.</p>
+      </div>
+      <div class="reason-card">
+        <span>03</span>
+        <h3>Karena kamu satu-satunya.</h3>
+        <p>Bukan tentang sempurna, tapi tentang kamu yang selalu berhasil aku pilih.</p>
+      </div>
+    </section>
+
+    <section class="memories" aria-label="Galeri kenangan">
+      <div class="section-heading">
+        <p class="eyebrow">Album kita</p>
+        <h2>Potongan kecil dari cerita yang besar.</h2>
+      </div>
+      <div class="gallery" id="gallery"></div>
+    </section>
+
+    <section class="promise">
+      <canvas id="starsCanvas" aria-hidden="true"></canvas>
+      <div class="promise-content">
+        <p class="script-title">Untuk nanti</p>
+        <h2>Aku pilih kamu, pelan-pelan, setiap hari.</h2>
+        <p>
+          Semoga halaman kecil ini bisa jadi pengingat bahwa kamu dicintai,
+          bukan hanya saat semuanya mudah, tapi juga saat dunia terasa melelahkan.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
